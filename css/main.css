@@ -9,7 +9,7 @@
   --paper: #ffffff;
   --serif: "Crimson Text", Georgia, "Times New Roman", serif;
   --sans: "Lato", "Helvetica Neue", Arial, sans-serif;
-  --measure: 44rem;
+  --measure: 52rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
