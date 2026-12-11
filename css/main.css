@@ -61,7 +61,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .page-intro p { color: var(--muted); font-size: 1.125rem; }
 
 /* Home hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 3rem; align-items: start; padding: 3.5rem 0 2.5rem; }
+.hero { display: grid; grid-template-columns: auto 13rem; justify-content: start; gap: 4rem; align-items: start; padding: 3.5rem 0 2.5rem; }
 .hero .role { font-size: 1.2rem; margin-bottom: 1.25rem; }
 .contact { list-style: none; padding: 0; margin: 0 0 1.5rem; color: var(--muted); }
 .contact li { margin: .15rem 0; }
